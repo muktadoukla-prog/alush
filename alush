@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alush</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Open+Sans:wght@300&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #0e0e0e;
+      color: #f3f3f3;
+      font-family: 'Open Sans', sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 3em;
+      letter-spacing: 3px;
+      color: #d8c3a5;
+      margin-bottom: 0.5em;
+    }
+
+    .quote {
+      font-style: italic;
+      font-size: 1.1em;
+      color: #c2b7a3;
+      margin-bottom: 2em;
+      max-width: 400px;
+    }
+
+    a {
+      text-decoration: none;
+      color: #f3f3f3;
+      border: 1px solid #f3f3f3;
+      padding: 10px 25px;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+
+    a:hover {
+      background-color: #d8c3a5;
+      color: #0e0e0e;
+      border-color: #d8c3a5;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 0.8em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="logo">Alush</div>
+  <div class="quote">“The soul speaks when the mind learns to listen.”</div>
+  <a href="http://linkr.ee/alush" target="_blank">Visit My Bio</a>
+  <footer>© 2025 Alush</footer>
+</body>
+</html>
